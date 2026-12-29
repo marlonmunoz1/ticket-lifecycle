@@ -28,9 +28,17 @@ This tutorial outlines the lifecycle of a ticket from intake to resolution withi
 
 <h3>To begin this lab connect to Windows Virtual Machine from Azure</h3><br>
 
-<h3>Ticket 1 Intake</h3><br>
+<h3>Ticket 1 - Intake</h3><br>
 
-<p>A - Go to <a href"http://localhost/osTicket">client osTicket portal</a> </p>
+<p>A - Go to <a href="http://localhost/osTicket">client osTicket portal</a><a> and create a new ticket.</a> </p><br>
+<img width="849" height="752" alt="Screenshot from 2026-12-28 15-05-52" src="https://github.com/user-attachments/assets/8a9281df-f28f-4982-b10e-c2194ee20754" /><br><br>
+
+
+
+<h3>Ticket 1 - Assignment and Communication</h3><br>
+
+<p>A - Now login to osTicket(login as John from Support Department).</p><br>
+
 
 
 <br />
