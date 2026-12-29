@@ -28,9 +28,9 @@ This tutorial outlines the lifecycle of a ticket from intake to resolution withi
 
 <h3>To begin this lab connect to Windows Virtual Machine from Azure</h3><br>
 
-<h3>Ticket 1</h3><br>
+<h3>Ticket 1 Intake</h3><br>
 
-<p>A - Go to <a href"http://localhost/osTicket"></a> </p>
+<p>A - Go to <a href"http://localhost/osTicket">client osTicket portal</a> </p>
 
 
 <br />
