@@ -39,6 +39,24 @@ This tutorial outlines the lifecycle of a ticket from intake to resolution withi
 
 <p>A - Now login to osTicket(login as John from Support Department).</p><br>
 
+<p>B - You will notice John cannot change any settings on the ticket and can only view it. For this we will need to sign out and sign back in as admin to change John's access from "View only" to "All Access".</p><br>
+<img width="909" height="572" alt="change access john to all" src="https://github.com/user-attachments/assets/00474493-d573-40d7-9bd5-ea7c26e9ee14" /><br><br>
+
+<p>C - Now that John has all access, we can now change ticket settings. We will update Priority Level to emergency in this ticket because the whole online banking system is down which is very troublesome for everyone involved.</p><br>
+<img width="650" height="256" alt="update priority level" src="https://github.com/user-attachments/assets/1bf8d9bd-ec0f-4f71-8fed-9939c504a781" /><br><br>
+
+<p>D - We will update SLA Plan to Sev-A due to the high urgency on this ticket.</p><br>
+<img width="647" height="248" alt="Sev-A" src="https://github.com/user-attachments/assets/f295c3bb-e1e3-4c77-a6b0-47925a50d0a8" /><br><br>
+
+<p>E - We will lastly change the help topic from General Inquiry to Business Critical Outage to accurately log this incident.</p><br>
+<img width="645" height="320" alt="help topic change" src="https://github.com/user-attachments/assets/299e3383-2062-4892-817f-03e1245d5d53" /><br><br>
+
+<h3>Ticket 1 - Working the Issue</h3><br>
+
+<p>A - Now that we updated the Tickets information accurately, we will forward this ticket to the SysAdmins Department (Jane Doe) due to the  </p>
+
+
+
 
 
 <br />
