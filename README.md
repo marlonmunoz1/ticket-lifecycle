@@ -53,7 +53,15 @@ This tutorial outlines the lifecycle of a ticket from intake to resolution withi
 
 <h3>Ticket 1 - Working the Issue</h3><br>
 
-<p>A - Now that we updated the Tickets information accurately, we will forward this ticket to the SysAdmins Department (Jane Doe) due to the  </p>
+<p>A - Now that we updated the Tickets information accurately, we will post a update to the ticket.</p><br>
+<img width="918" height="196" alt="post reply" src="https://github.com/user-attachments/assets/25aa98fd-c43b-4b4b-86a0-e8d36549cb5d" /><br><br>
+
+<p>B - We will escalate this ticket to the SysAdmins Department(Jane Doe) due to high severity.</p><br>
+<img width="918" height="196" alt="post reply" src="https://github.com/user-attachments/assets/a6babdf2-e547-4b74-9509-68eb58f7cd10" /><br><br>
+
+<p>C - Log out of John Doe account and now log in to Jane Doe</p>
+
+
 
 
 
