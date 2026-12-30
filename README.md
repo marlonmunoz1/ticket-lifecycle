@@ -30,7 +30,7 @@ This tutorial outlines the lifecycle of a ticket from intake to resolution withi
 
 <h3>Ticket 1 - Intake</h3><br>
 
-<p>A - Go to <a href="http://localhost/osTicket">client osTicket portal</a><a> and create a new ticket.</a> </p><br>
+<p>A - Go to <a href="http://localhost/osTicket">client osTicket portal</a>and create a new ticket. </p><br>
 <img width="849" height="752" alt="Screenshot from 2026-12-28 15-05-52" src="https://github.com/user-attachments/assets/8a9281df-f28f-4982-b10e-c2194ee20754" /><br><br>
 
 
@@ -53,7 +53,7 @@ This tutorial outlines the lifecycle of a ticket from intake to resolution withi
 
 <h3>Ticket 1 - Working the Issue</h3><br>
 
-<p>A - Now that we updated the Tickets information accurately, we will post a update to the ticket.</p><br>
+<p>A - Now that we updated the Ticket's information accurately, we will post an update to the ticket.</p><br>
 <img width="918" height="196" alt="post reply" src="https://github.com/user-attachments/assets/25aa98fd-c43b-4b4b-86a0-e8d36549cb5d" /><br><br>
 
 <p>B - We will escalate this ticket to the SysAdmins Department(Jane Doe) due to high severity.</p><br>
@@ -61,7 +61,7 @@ This tutorial outlines the lifecycle of a ticket from intake to resolution withi
 
 <p>C - Log out of John Doe account and now log in to Jane Doe Agent Account.</p><br>
 
-<p>D - Post a update on the ticket from the Jane Doe Account from SysAdmins Department.</p><br>
+<p>D - Post an update on the ticket from the Jane Doe Account from SysAdmins Department.</p><br>
 <img width="906" height="474" alt="reply jane doe" src="https://github.com/user-attachments/assets/255e3452-bbdb-4734-84a3-334b9fcff74f" /><br><br>
 
 <h3>Ticket 1 - Resolution</h3><br>
@@ -81,6 +81,8 @@ This tutorial outlines the lifecycle of a ticket from intake to resolution withi
 <p>A - Log out of Jane Doe Agent Account and log back into John's Account. Set Priority High and SLA Plan to Sev-A since CFO's laptop is needed for an important meeting.</p><br>
 <img width="895" height="241" alt="high priority 2" src="https://github.com/user-attachments/assets/dfb95fc1-a4b3-422e-95ae-b7cce1656852" /><br><br>
 
+<p>B - Also keep Department assigned to support since this is a technical issue that Support department can take a look at.</p>
+
 
 
 <h3>Ticket 2 - Working the Issue</h3><br>
@@ -93,5 +95,5 @@ This tutorial outlines the lifecycle of a ticket from intake to resolution withi
 <img width="909" height="220" alt="solution " src="https://github.com/user-attachments/assets/b24f84fe-2925-43c2-8de2-24ea88e09b3c" /><br><br>
 
 
-<h3>This lab is concluded.</h3>
+<h3>This osTicket -ticket lifecycle lab is concluded.</h3>
 <br />
