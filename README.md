@@ -71,9 +71,27 @@ This tutorial outlines the lifecycle of a ticket from intake to resolution withi
 
 
 
+<h3>Ticket 2 - Intake</h3><br>
+
+<p>A - Create another ticket from <a href="http://localhost/osTicket">client osTicket portal</a><a> osTicket client portal.</a></p><br>
+<img width="832" height="780" alt="create ticket 3" src="https://github.com/user-attachments/assets/affbc679-fe3d-4fec-9156-c23bf724151c" /><br>
+
+<h3>Ticket 2 - Assignment and Communication</h3><br>
+
+<p>A - Log out of Jane Doe Agent Account and log back into John's Account. Set Priority High and SLA Plan to Sev-A since CFO's laptop is needed for an important meeting.</p><br>
+<img width="895" height="241" alt="high priority 2" src="https://github.com/user-attachments/assets/dfb95fc1-a4b3-422e-95ae-b7cce1656852" /><br><br>
 
 
 
+<h3>Ticket 2 - Working the Issue</h3><br>
+
+<p>A - Post any details and findings of ticket issue and log it in ticket.</p><br>
+<img width="902" height="665" alt="Reponse 1" src="https://github.com/user-attachments/assets/b3195213-c502-4fab-9e83-4ce9b14ef41a" /><br><br>
+
+<h3>Ticket 2 - Resolution</h3><br>
+<p>A - Once solution has been found, post the findings to the ticket to log. Set ticket to resolved.</p><br>
+<img width="909" height="220" alt="solution " src="https://github.com/user-attachments/assets/b24f84fe-2925-43c2-8de2-24ea88e09b3c" /><br><br>
 
 
+<h3>This lab is concluded.</h3>
 <br />
