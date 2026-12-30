@@ -59,7 +59,16 @@ This tutorial outlines the lifecycle of a ticket from intake to resolution withi
 <p>B - We will escalate this ticket to the SysAdmins Department(Jane Doe) due to high severity.</p><br>
 <img width="918" height="196" alt="post reply" src="https://github.com/user-attachments/assets/a6babdf2-e547-4b74-9509-68eb58f7cd10" /><br><br>
 
-<p>C - Log out of John Doe account and now log in to Jane Doe</p>
+<p>C - Log out of John Doe account and now log in to Jane Doe Agent Account.</p><br>
+
+<p>D - Post a update on the ticket from the Jane Doe Account from SysAdmins Department.</p><br>
+<img width="906" height="474" alt="reply jane doe" src="https://github.com/user-attachments/assets/255e3452-bbdb-4734-84a3-334b9fcff74f" /><br><br>
+
+<h3>Ticket 1 - Resolution</h3><br>
+
+<p>A - Post Solution to ticket and you may now set ticket as resolved.</p><br>
+<img width="904" height="318" alt="post solution and close ticket" src="https://github.com/user-attachments/assets/76125558-a8b3-490a-a88e-3890a694f4c9" /><br><br>
+
 
 
 
